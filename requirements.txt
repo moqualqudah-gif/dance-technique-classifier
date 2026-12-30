@@ -1,0 +1,7 @@
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+
+# Only needed to process your own videos
+mediapipe==0.10.9
+opencv-python
